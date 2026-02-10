@@ -104,16 +104,6 @@ This method uses a service account, which is useful for automated scripts or whe
 10. Download the key file and save it as `service_account_credentials.json` in the same directory as the script or set the `GSC_CREDENTIALS_PATH` environment variable to point to its location
 11. Add your service account email address to appropriate Search Console properties
 
-**🎬 Watch this beginner-friendly tutorial on Youtube:**
-
-<div align="center">
-  <a href="https://youtu.be/PCWsK5BgSd0">
-    <img src="https://i.ytimg.com/vi/PCWsK5BgSd0/maxresdefault.jpg" alt="Google Search Console API Setup Tutorial" width="600" style="margin: 20px 0; border-radius: 8px;">
-  </a>
-</div>
-
-*Click the image above to watch the step-by-step video tutorial*
-
 ### 2. Install Required Software
 
 You'll need to install these tools on your computer:
@@ -135,7 +125,7 @@ You need to download this tool to your computer. The easiest way is:
 Alternatively, if you're familiar with Git:
 
 ```bash
-git clone https://github.com/AminForou/mcp-gsc.git
+git clone https://github.com/girardmaxime33000/mcp-gsc.git
 ```
 
 ### 4. Install Required Components
@@ -368,14 +358,3 @@ If you encounter any other unexpected issues during installation or usage:
 
 Remember that most issues have been encountered by others before, and there's usually a straightforward solution available.
 
----
-
-## Contributing
-
-Found a bug or have an idea for improvement? We welcome your input! Open an issue or submit a pull request on GitHub.
-
----
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
